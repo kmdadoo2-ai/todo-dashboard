@@ -1,0 +1,62 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-08-25T02:28:06.185Z",
+  "activeFeatures": [
+    "todo-dashboard-ui-clarity"
+  ],
+  "primaryFeature": "todo-dashboard-ui-clarity",
+  "features": {
+    "todo-dashboard-ui-clarity": {
+      "phase": "completed",
+      "matchRate": null,
+      "iterationCount": 0,
+      "documents": {},
+      "completedAt": "2026-08-25T02:28:06.183Z"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Starter",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-08-24T09:54:55.172Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-08-25T02:28:06.185Z"
+  },
+  "history": [
+    {
+      "feature": "todo-dashboard-ui-clarity",
+      "from": "do",
+      "to": "check",
+      "timestamp": "2026-08-24T09:54:55.190Z"
+    },
+    {
+      "feature": "todo-dashboard-ui-clarity",
+      "action": "phase_complete",
+      "phase": "do",
+      "nextPhase": "check",
+      "timestamp": "2026-08-24T09:54:55.192Z"
+    },
+    {
+      "feature": "todo-dashboard-ui-clarity",
+      "from": "check",
+      "to": "report",
+      "timestamp": "2026-08-24T09:59:06.554Z"
+    },
+    {
+      "feature": "todo-dashboard-ui-clarity",
+      "action": "phase_complete",
+      "phase": "act",
+      "nextPhase": "report",
+      "timestamp": "2026-08-24T09:59:06.556Z"
+    },
+    {
+      "feature": "todo-dashboard-ui-clarity",
+      "action": "phase_complete",
+      "phase": "report",
+      "nextPhase": "completed",
+      "timestamp": "2026-08-25T02:28:06.185Z"
+    }
+  ]
+}
